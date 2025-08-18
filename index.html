@@ -110,6 +110,21 @@
     swiper-slide img {
       display: block;
     }
+
+    .swiper-button-next,
+    .swiper-button-prev {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 50%;
+      width: 44px;
+      height: 44px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    }
+    .swiper-button-next::after,
+    .swiper-button-prev::after {
+      font-size: 20px;
+      font-weight: bold;
+      color: #2563eb;
+    }
   </style>
 
   <body>
@@ -510,6 +525,7 @@
             centered-slides="false"
             space-between="10"
             navigation="true"
+            grab-cursor="true"
           >
             <swiper-slide class="cart">
               <div class="">
@@ -671,6 +687,62 @@
         </div>
       </div>
     </div>
+
+    <!-- footer -->
+    <footer class="containner-width">
+      <div class="footer">
+        <div class="box-footer">
+          <h1>Zando app</h1>
+          <img
+            src="https://i.pinimg.com/736x/9a/9a/16/9a9a16b12880f1f14dbf3fb2ad64bf95.jpg"
+            alt=""
+          />
+        </div>
+        <div class="box-footer">
+          <h1>LOYALTY</h1>
+          <ul>
+            <li>
+              <a href="">
+                <i class="fa-solid fa-hand-holding-heart"></i> Membership&
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="box-footer">
+          <h1>Follow Us</h1>
+          <ul>
+            <li>
+              <a href=""> <i class="fa-brands fa-facebook"></i> Facebook </a>
+            </li>
+            <li>
+              <a href=""> <i class="fa-brands fa-instagram"></i>Instagram </a>
+            </li>
+          </ul>
+        </div>
+        <div class="box-footer">
+           <h1>CUSTOMER SERVICES</h1>
+            <ul>
+            <li>
+              <a href=""> <i class="fa-brands fa-facebook"></i> Facebook </a>
+            </li>
+            <li>
+              <a href=""> <i class="fa-brands fa-instagram"></i>Instagram </a>
+            </li>
+          </ul>
+        </div>
+        <div class="box-footer">
+            <h1>Contact Us</h1>
+        </div>
+        <div class="box-footer">
+            <h1>WE ACCEPT</h1>
+            <img src="https://zandokh.com/image/catalog/logo/web-footer/We-accept-payment%E2%80%93for-web-footer-1.png" alt="">
+        </div>
+      </div>
+
+      <div class="text-footer">
+        <span>2015 - 2025 Zando. All rights reserved.</span>
+      </div>
+    </footer>
   </body>
 </html>
 
